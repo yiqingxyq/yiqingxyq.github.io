@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-11-23 14:14:00-0400
+date: 2026-12-17 12:00:00-0800
 inline: true
 ---
 
-Gave a talk about synthetic data approaches for coding agent training at AWS AI Lab!
+Two papers got accepted to ICLR 2027!! ([FORK](https://arxiv.org/abs/2610.33512) and [DITTO](https://arxiv.org/abs/2605.20506))
