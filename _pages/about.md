@@ -29,7 +29,7 @@ My research focuses on coding agents, AI for science, agentic post-training, and
 * **AI for Science.** Develop an aerospace benchmark equipped with an RSI-based physical simulator refinement pipeline, mitigate reward hacking in rubric-based reinforcement learning for scientific and medical tasks, and design fine-grained evaluation frameworks for medical text generation.<br>
 [Space Odyssey](https://agentfrontierlab.org/) (Preprint 2026) · [FORK](https://arxiv.org/abs/2610.33512) (ICLR'27) · [DocLens](https://arxiv.org/abs/2311.09581) (ACL'24)
 
-* **Agentic Post-Training.** Construct scalable and effective agent training environments, design lightweight training tasks that generalize to multiple coding agent benchmarks, and tackle reward-hacking for rubric-based RL.<br>
+* **Agentic Post-Training.** Construct scalable agent training environments, design lightweight training tasks that generalize across benchmarks, and design reward signals for the optimization of rubric-based reinforcement learning.<br>
 [Hybrid-Gym](https://arxiv.org/abs/2602.16819) (ICML'26) · [RepoST](https://repost-code-gen.github.io/) (COLM'25) · [FORK](https://arxiv.org/abs/2610.33512) (ICLR'27) · [USI](https://arxiv.org/abs/2603.11245) (COLM'26) · [DITTO](https://arxiv.org/abs/2605.20506) (ICLR'27)
 
 * **Factuality.** Train critique-based evaluators that substantially improve factuality training, design evaluation frameworks for reliable and trustworthy clinical text generation, and continually pretrain LLMs for better generalizability.<br>
